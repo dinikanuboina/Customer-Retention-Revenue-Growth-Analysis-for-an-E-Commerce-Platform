@@ -4,16 +4,16 @@ The business wants to understand customer purchasing behavior, identify churn dr
 
 # Business Questions
 
-You must fix these before getting data:
 
-How is revenue trending monthly and yearly?
 
-Who are the most valuable customers?
+1.How is revenue trending monthly and yearly?
 
-What percentage of customers are returning?
+2.Who are the most valuable customers?
 
-When do customers churn?
+3.What percentage of customers are returning?
 
-Which products/categories drive the most revenue?
+4.When do customers churn?
 
-How do discounts affect retention and revenue?
+5.Which products/categories drive the most revenue?
+
+6.How do discounts affect retention and revenue?
